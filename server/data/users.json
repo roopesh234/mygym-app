@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "51b96f1e-da36-47a0-8a06-81559f585be1",
+      "username": "Roopesh",
+      "email": "sroopesh6@gmail.com",
+      "password": "$2b$10$WGkh.wq0Rf7qfCcT46vVqO03D/4gtJ.HXvE/m0d635JpED3LlgWtG",
+      "createdAt": "2026-04-25T05:03:27.657Z"
+    },
+    {
+      "id": "b7054a51-47fe-4353-8269-9824c715701a",
+      "username": "roopeshs",
+      "email": "sroopesh242@gmail.com",
+      "password": "$2b$10$BM8jeVryHLA7QDOUBiiZmOGgpCEPb/0TuSp1nm3MR5n1mIh5CtsYe",
+      "createdAt": "2026-04-25T08:51:54.131Z"
+    }
+  ]
+}
