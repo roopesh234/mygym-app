@@ -15,6 +15,38 @@
       "loggedAt": "2026-04-25T08:53:00.000Z",
       "note": "h",
       "createdAt": "2026-04-25T08:53:35.846Z"
+    },
+    {
+      "id": "5bf09406-22e7-4db7-86cb-fb040e668701",
+      "userId": "51b96f1e-da36-47a0-8a06-81559f585be1",
+      "weightKg": 75,
+      "loggedAt": "2026-01-01T15:39:00.000Z",
+      "note": "started",
+      "createdAt": "2026-04-25T15:29:07.020Z"
+    },
+    {
+      "id": "a10f4fc5-d692-4017-80a9-a779d4379116",
+      "userId": "51b96f1e-da36-47a0-8a06-81559f585be1",
+      "weightKg": 74.1,
+      "loggedAt": "2026-02-01T14:53:00.000Z",
+      "note": "fasted",
+      "createdAt": "2026-04-25T15:29:46.005Z"
+    },
+    {
+      "id": "693a4823-6873-470a-9124-8b8da71ef38a",
+      "userId": "51b96f1e-da36-47a0-8a06-81559f585be1",
+      "weightKg": 73.1,
+      "loggedAt": "2026-03-01T01:16:00.000Z",
+      "note": "woww",
+      "createdAt": "2026-04-25T15:30:38.734Z"
+    },
+    {
+      "id": "277ce1d9-8946-4e7b-a17a-094652a0a0d7",
+      "userId": "51b96f1e-da36-47a0-8a06-81559f585be1",
+      "weightKg": 72,
+      "loggedAt": "2026-04-01T02:04:00.000Z",
+      "note": "done",
+      "createdAt": "2026-04-25T15:31:09.299Z"
     }
   ]
 }

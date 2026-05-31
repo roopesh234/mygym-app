@@ -102,11 +102,25 @@ Copy `.env.example` to `.env`. Important keys:
 
 ## Deployment notes
 
-1. **Build the client** with the correct `VITE_API_BASE` and `VITE_PUBLIC_BASE_URL` for your host.  
-2. **Run the API** with Node (`node server/ai.mjs` or a process manager) and the same `.env` (or injected secrets).  
+### Netlify (frontend) + Render (API)
+
+Netlify only hosts the **static React app**. The Express API (`server/ai.mjs`) must run on a Node host (e.g. [Render](https://render.com)) — otherwise `/api/*` returns Netlify’s HTML 404 page and login fails.
+
+1. **Deploy the API on Render** — connect this repo and use the included `render.yaml`, or create a Web Service with `npm start`. Set `OPENAI_API_KEY` and `JWT_SECRET` in Render env vars.
+2. **Copy the Render URL** (e.g. `https://my-g-ym-api.onrender.com`).
+3. **In Netlify → Site configuration → Environment variables**, add:
+   - `NETLIFY_API_PROXY_URL` = your Render URL (no trailing slash)
+4. **Trigger a new Netlify deploy** (Deploys → Trigger deploy). The build writes `dist/_redirects` to proxy `/api/*` to Render.
+
+Local dev is unchanged: `npm run dev` runs Vite + API with the dev proxy.
+
+### General
+
+1. **Build the client** with the correct `VITE_PUBLIC_BASE_URL` for your host (if not served from `/`).  
+2. **Run the API** with Node (`npm start` or a process manager) and production secrets.  
 3. **HTTPS** in production.  
-4. **SPA routing:** The server for static files must **fallback to `index.html`** for client-side routes (e.g. `/weight`, `/calculator`).  
-5. **CORS:** If the web app and API are on different domains, the API must allow the web origin; `cors({ origin: true })` is permissive for development only — tighten for production if required.
+4. **SPA routing:** Static hosts must **fallback to `index.html`** for client-side routes — handled automatically for Netlify via the build script.  
+5. **CORS:** If you set `VITE_API_BASE` instead of `NETLIFY_API_PROXY_URL`, the browser calls the API cross-origin; this project enables `cors({ origin: true })` for that case.
 
 ## Project layout (abbrev.)
 

@@ -523,7 +523,7 @@ app.get('/api/health', (_req, res) => {
   })
 })
 
-const port = Number(process.env.AI_SERVER_PORT) || 8787
+const port = Number(process.env.PORT || process.env.AI_SERVER_PORT) || 8787
 initDb()
   .then(() => {
     app.listen(port, '0.0.0.0', () => {

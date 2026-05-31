@@ -1,20 +1,20 @@
 {
   "profiles": {
     "51b96f1e-da36-47a0-8a06-81559f585be1": {
-      "updatedAt": "2026-04-25T08:47:25.547Z",
+      "updatedAt": "2026-04-25T15:25:49.032Z",
       "gender": "male",
       "age": 25,
-      "weight": 70,
+      "weight": 73,
       "height": 175,
       "calories": 2000,
       "activity": 1.55,
-      "targetWeight": 65,
+      "targetWeight": 70,
       "timelineMonths": 4,
-      "bmi": 22.857142857142858,
+      "bmi": 23.836734693877553,
       "bmiCategory": "Normal Weight 🎉",
-      "tdee": 2594,
-      "caloricDelta": -594,
-      "kgPerMonth": -2.314285714285714
+      "tdee": 2641,
+      "caloricDelta": -641,
+      "kgPerMonth": -2.4974025974025973
     },
     "b7054a51-47fe-4353-8269-9824c715701a": {
       "updatedAt": "2026-04-25T08:53:07.079Z",
